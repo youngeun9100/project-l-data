@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "latestDraw": 1254,
-  "latestDrawDate": "2026-12-12",
+  "latestDraw": 1255,
+  "latestDrawDate": "2026-12-19",
   "source": "https://www.dhlottery.co.kr/lt645/winNumber",
   "draws": [
     {
@@ -16305,6 +16305,19 @@
         43
       ],
       "bonus": 23
+    },
+    {
+      "draw": 1255,
+      "date": "2026-12-19",
+      "numbers": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "bonus": 27
     }
   ]
 }
